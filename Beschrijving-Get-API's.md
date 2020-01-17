@@ -109,25 +109,26 @@ Geeft een json string terug in de volgende vorm:
 Geeft een json string terug in de volgende vorm:
 ```
 {"actual":[
-  {"name": "timestamp", "value": "210313000001S"},
-  {"name": "energy_delivered_tariff1", "value": 2329.002, "unit": "kWh"},
-  {"name": "energy_delivered_tariff2", "value": 8501.602, "unit": "kWh"},
-  {"name": "energy_returned_tariff1", "value": 353.533, "unit": "kWh"},
-  {"name": "energy_returned_tariff2", "value": 196.492, "unit": "kWh"},
-  {"name": "power_delivered", "value": 1.170, "unit": "kW"},
+  {"name": "timestamp", "value": "210419050001S"},
+  {"name": "energy_delivered_tariff1", "value": 2332.511, "unit": "kWh"},
+  {"name": "energy_delivered_tariff2", "value": 8514.767, "unit": "kWh"},
+  {"name": "energy_returned_tariff1", "value": 353.841, "unit": "kWh"},
+  {"name": "energy_returned_tariff2", "value": 196.645, "unit": "kWh"},
+  {"name": "power_delivered", "value": 1.880, "unit": "kW"},
   {"name": "power_returned", "value": 0.000, "unit": "kW"},
-  {"name": "voltage_l1", "value": 240.000, "unit": "V"},
-  {"name": "voltage_l2", "value": 237.000, "unit": "V"},
-  {"name": "voltage_l3", "value": 233.000, "unit": "V"},
-  {"name": "current_l1", "value": 1, "unit": "A"},
-  {"name": "current_l2", "value": 3, "unit": "A"},
+  {"name": "voltage_l1", "value": 239.000, "unit": "V"},
+  {"name": "voltage_l2", "value": 236.000, "unit": "V"},
+  {"name": "voltage_l3", "value": 237.000, "unit": "V"},
+  {"name": "current_l1", "value": 3, "unit": "A"},
+  {"name": "current_l2", "value": 0, "unit": "A"},
   {"name": "current_l3", "value": 0, "unit": "A"},
-  {"name": "power_delivered_l1", "value": 0.521, "unit": "kW"},
-  {"name": "power_delivered_l2", "value": 0.378, "unit": "kW"},
-  {"name": "power_delivered_l3", "value": 0.274, "unit": "kW"},
+  {"name": "power_delivered_l1", "value": 0.500, "unit": "kW"},
+  {"name": "power_delivered_l2", "value": 0.899, "unit": "kW"},
+  {"name": "power_delivered_l3", "value": 0.480, "unit": "kW"},
   {"name": "power_returned_l1", "value": 0.000, "unit": "kW"},
   {"name": "power_returned_l2", "value": 0.000, "unit": "kW"},
-  {"name": "power_returned_l3", "value": 0.000, "unit": "kW"}
+  {"name": "power_returned_l3", "value": 0.000, "unit": "kW"},
+  {"name": "gas_delivered", "value": 2963.380, "unit": "m3"}
 ]}
 ```
 
@@ -180,7 +181,7 @@ De api geeft een json string terug in de volgende vorm:
   {"name": "gas_device_type", "value": 3},
   {"name": "gas_equipment_id", "value": "4730303339301234563532303530323136"},
   {"name": "gas_valve_position", "value": "-"},
-  {"name": "gas_delivered", "value": "2958.92", "unit": "m3"},
+  {"name": "gas_delivered", "value": 2958.920, "unit": "m3"},
   {"name": "thermal_device_type", "value": "-"},
   {"name": "thermal_equipment_id", "value": "-"},
   {"name": "thermal_valve_position", "value": "-"},
