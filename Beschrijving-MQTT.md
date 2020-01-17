@@ -63,7 +63,7 @@ Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interv
 ## MQTT Publicaties volgen
 Met een MQTT client kun je de berichten zien binnen komen op bij de MQTT broker.
 
-Gebruik je bijvoorbeeld Mosquitto dan laat het volgende commando de bovenstaande uitvoer zien:
+Gebruik je bijvoorbeeld [[Mosquitto|http://mosquitto.org/]] dan laat het volgende commando de bovenstaande uitvoer zien:
 ```
 $  mosquitto_sub -u <MQTT User> -P <MQTT Password> -h <MQTT Broker> -t 'DSMR-API/#'
 ```
