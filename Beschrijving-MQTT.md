@@ -18,6 +18,7 @@ Dit is het `Top Topic` waarin de DSMR-logger zijn berichten zal zetten.
 Hier vul je in om de hoeveel seconden de MQTT berichten moeten worden verzonden. Een goede waarde is bijvoorbeeld
 60 (seconden).
 
+## De MQTT publicaties
 Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interval" seconden een serie berichten naar de MQTT broker worden verzonden. Deze berichten zien er zo uit:
 
 ```
@@ -65,3 +66,5 @@ Gebruik je bijvoorbeeld Mosquitto dan laat het volgende commando de bovenstaande
 ```
 $  mosquitto_sub -u <MQTT User> -P <MQTT Password> -h <MQTT Broker> -t 'DSMR-API/#'
 ```
+Hierbij moet je `<MQTT User>` vervangen door de werkelijke gebruikersnaam, `<MQTT Password>` door
+het daarbij behorende password en `<MQTT Broker>` door de URL of het IP adres van de MQTT broker!
