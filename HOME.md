@@ -10,5 +10,5 @@ Eventuele presentatie van de data in een browser is mogelijk maar moet binnen
 de browser opgemaakt worden waarbij de browser zijn data via dezelfde api calls
 moet binnen halen.
 
-* [[Beschrijving GET API's|BeschrijvingAPIs]]
+* [[Beschrijving GET API's|BeschrijvingGetAPIs]]
 * [[Beschrijving POST API's|BeschrijvingPostAPIs]]
