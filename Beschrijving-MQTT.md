@@ -2,10 +2,10 @@ Om de DSMR-logger gegevens naar een MQTT broker te laten sturen moet in de setti
 de volgende rubrieken worden ingevuld:
 
 ## MQTT Broker
-Vul hier de URL (bijvoorbeeld "hassio.local") of het IP-adres (bijvoorbeeld "192.168.1.189") van de broker in.
+Vul hier de URL (bijvoorbeeld "`hassio.local`") of het IP-adres (bijvoorbeeld "`192.168.1.189`") van de broker in.
 
 ## MQTT User
-Vul hier de gebruikers naam van de MQTT broker in (bijvoorbeeld "mqttUser"). Als de broker geen gebruikers
+Vul hier de gebruikers naam van de MQTT broker in (bijvoorbeeld "`mqttUser`"). Als de broker geen gebruikers
 naam verlangt moet je deze setting leeg laten.
 
 ## MQTT Password
@@ -14,11 +14,12 @@ Als de MQTT User een password heeft moet je die hier invullen.
 ## MQTT TopTopic
 Dit is het `Top Topic` waarin de DSMR-logger zijn berichten zal zetten.
 
-## MQTT Interval
-Hier vul je in om de hoeveel seconden de MQTT berichten moeten worden verzonden. Een goede waarde is bijvoorbeeld
-60 (seconden).
+Het default TopTopic van de DSMRloggerAPI firmware is `DSMR-API`.
 
-## De MQTT publicaties
+## MQTT Interval
+Hier vul je in om de hoeveel seconden de DSMR-logger MQTT berichten moeten verzenden. Een goede waarde is bijvoorbeeld `60` (seconden).
+
+# De MQTT publicaties
 Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interval" seconden een serie berichten naar de MQTT broker worden verzonden. Deze berichten zien er zo uit:
 
 ```
@@ -60,7 +61,7 @@ Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interv
 {"gas_delivered": [{"value": 2964.360, "unit": "m3"}]}
 ```
 
-## MQTT Publicaties volgen
+# MQTT Publicaties volgen
 Met een MQTT client kun je de berichten zien binnen komen op bij de MQTT broker.
 
 Gebruik je bijvoorbeeld [[Mosquitto|http://mosquitto.org/]] dan laat het volgende commando de bovenstaande uitvoer zien:
