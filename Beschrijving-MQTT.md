@@ -60,6 +60,7 @@ Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interv
 {"gas_delivered": [{"value": 2964.360, "unit": "m3"}]}
 ```
 
+## MQTT Broker uitlezen
 Met een MQTT client kun je de berichten zien binnen komen op bij de MQTT broker.
 
 Gebruik je bijvoorbeeld Mosquitto dan laat het volgende commando de bovenstaande uitvoer zien:
