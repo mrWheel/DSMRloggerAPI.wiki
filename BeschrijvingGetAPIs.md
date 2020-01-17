@@ -1,4 +1,4 @@
-# Beschrijving API's
+# Beschrijving GET API's
 
 * [Device Information](#Device-Information)
 * [Device Time](#Device-Time)
