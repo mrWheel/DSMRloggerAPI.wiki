@@ -65,13 +65,13 @@ Geeft een json string terug in de volgende vorm:
 Geeft een json string terug in de volgende vorm:
 ```
 {"settings":[
-  {"name": "ed_tariff1", "value": 0.150, "type": "f", "min": 0, "max": 10},
-  {"name": "ed_tariff2", "value": 0.170, "type": "f", "min": 0, "max": 10},
-  {"name": "er_tariff1", "value": 0.130, "type": "f", "min": 0, "max": 10},
-  {"name": "er_tariff2", "value": 0.140, "type": "f", "min": 0, "max": 10},
-  {"name": "gd_tariff", "value": 0.340, "type": "f", "min": 0, "max": 10},
-  {"name": "electr_netw_costs", "value": 24.000, "type": "f", "min": 0, "max": 100},
-  {"name": "gas_netw_costs", "value": 12.000, "type": "f", "min": 0, "max": 100},
+  {"name": "ed_tariff1", "value": 0.15123, "type": "f", "min": 0, "max": 10},
+  {"name": "ed_tariff2", "value": 0.17092, "type": "f", "min": 0, "max": 10},
+  {"name": "er_tariff1", "value": 0.13087, "type": "f", "min": 0, "max": 10},
+  {"name": "er_tariff2", "value": 0.14567, "type": "f", "min": 0, "max": 10},
+  {"name": "gd_tariff", "value": 0.23456, "type": "f", "min": 0, "max": 10},
+  {"name": "electr_netw_costs", "value": 24.00, "type": "f", "min": 0, "max": 100},
+  {"name": "gas_netw_costs", "value": 12.00, "type": "f", "min": 0, "max": 100},
   {"name": "tlgrm_interval", "value": 10, "type": "i", "min": 1, "max": 60},
   {"name": "mqtt_broker", "value":" hassio.local", "type": "s", "maxlen": 101},
   {"name": "mqtt_broker_port", "value": 1883, "type": "i", "min": 0, "max": 9999},
