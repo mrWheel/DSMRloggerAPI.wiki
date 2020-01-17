@@ -1,9 +1,8 @@
 # Beschrijving POST API's
 
-* [Device Settings](##Device-Settings)
 
 ## Device Setting
-Om de settings van de DSMR-logger aan te passen moet gebruik gemaakt worden van 
+Om de settings van de DSMR-logger aan te passen moet gebruik worden gemaakt van 
 onderstaand API:
 ```
    /api/v1/dev/settings/{"name":"<settingVeld>","value":<nieuweWaarde>}
