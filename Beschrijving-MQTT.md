@@ -69,3 +69,5 @@ $  mosquitto_sub -u <MQTT User> -P <MQTT Password> -h <MQTT Broker> -t 'DSMR-API
 ```
 Hierbij moet je `<MQTT User>` vervangen door de werkelijke gebruikersnaam, `<MQTT Password>` door
 het daarbij behorende password en `<MQTT Broker>` door de URL of het IP adres van de MQTT broker!
+
+`DSMR-API` is het default `TopTopic`. Heb je dit in de settings aangepast, dan moet je in plaats van DSMR-API natuurlijk het TopTopic gebruiken zoals je het in de settings hebt opgegeven.
