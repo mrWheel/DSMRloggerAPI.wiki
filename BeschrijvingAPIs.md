@@ -32,16 +32,16 @@ Geeft een json string terug in de volgende vorm:
   {"name": "flashchiprealsize", "value": 4.000, "unit": "MB"},
   {"name": "flashchipspeed", "value": 80.000, "unit": "MHz"},
   {"name": "flashchipmode", "value": "DOUT"},
-{"name": "boardtype", "value": "ESP8266_GENERIC"},
-{"name": "ssid", "value": "YourWiFiNetwork"},
-{"name": "ipaddress", "value": "192.168.1.108"},
-{"name": "wifirssi", "value": -68},
-{"name": "hostname", "value": "DSMR-API"},
-{"name": "uptime", "value": "8(d):13(h):29"},
-{"name": "telegramcount", "value": 29869},
-{"name": "telegramerrors", "value": 19},
-{"name": "reboots", "value": 3},
-{"name": "lastreset", "value": "Software Watchdog"}
+  {"name": "boardtype", "value": "ESP8266_GENERIC"},
+  {"name": "ssid", "value": "YourWiFiNetwork"},
+  {"name": "ipaddress", "value": "192.168.1.108"},
+  {"name": "wifirssi", "value": -68},
+  {"name": "hostname", "value": "DSMR-API"},
+  {"name": "uptime", "value": "8(d):13(h):29"},
+  {"name": "telegramcount", "value": 29869},
+  {"name": "telegramerrors", "value": 19},
+  {"name": "reboots", "value": 3},
+  {"name": "lastreset", "value": "Software Watchdog"}
 ]}
 ```
 
@@ -137,10 +137,10 @@ Deze API geeft alle velden terug die door de Smart Meter verstuurd kunnen worden
 De api geeft een json string terug in de volgende vorm:
 ```
 {"fields":[
-  {"name": "identification", "value": "XMX5LGBBLB2410065887"},
+  {"name": "identification", "value": "XMX5LGBB123456065887"},
   {"name": "p1_version", "value": "50"},
   {"name": "timestamp", "value": "210313113001S"},
-  {"name": "equipment_id", "value": "4530303336303000000000000000000040"},
+  {"name": "equipment_id", "value": "1234563336303000000000000000000040"},
   {"name": "energy_delivered_tariff1", "value": 2329.048, "unit": "kWh"},
   {"name": "energy_delivered_tariff2", "value": 8501.762, "unit": "kWh"},
   {"name": "energy_returned_tariff1", "value": 353.536, "unit": "kWh"},
@@ -174,7 +174,7 @@ De api geeft een json string terug in de volgende vorm:
   {"name": "power_returned_l2", "value": 0.421, "unit": "kW"},
   {"name": "power_returned_l3", "value": 0.405, "unit": "kW"},
   {"name": "gas_device_type", "value": 3},
-  {"name": "gas_equipment_id", "value": "4730303339303031363532303530323136"},
+  {"name": "gas_equipment_id", "value": "4730303339301234563532303530323136"},
   {"name": "gas_valve_position", "value": "-"},
   {"name": "gas_delivered", "value": "2958.92", "unit": "m3"},
   {"name": "thermal_device_type", "value": "-"},
@@ -194,9 +194,12 @@ De api geeft een json string terug in de volgende vorm:
 Om de waarde van één specifiek veld op te vragen kan de volgende API gebruikt worden:
 ```
    /api/v1/sm/fields/{veld-naam}
+```
+Bijvoorbeeld onderstaande API call:
+```
    /api/v1/sm/fields/current_l2
 ```
-Deze API zal de volgende json string terug geven:
+.. zal de volgende json string terug geven:
 ```
 {"fields":[
   {"name": "timestamp", "value": "210315080001S"},
@@ -206,7 +209,7 @@ Deze API zal de volgende json string terug geven:
 
 # Smart Meter Telegram
 ```
-   /api/v1/dev/time
+   /api/v1/sm/telegram
 ```
 Geeft het volgende terug:
 ```
@@ -253,13 +256,21 @@ Dit is het volledige telegram zoals die door de Smart Meter wordt verstuurd, inc
 
 
 # History
+Het algemene formaat van deze API is:
+```
+      /api/v1/hist/{hours|days|months}
+of    
+      /api/v1/hist/{hours|days|months}/{asc|desc}
+```
+Default sortering is **ascending** (nieuwste gegevens éérst, oudste laatst).
+
 * [Historie Uren](##Historie-Uren)
 * [Historie Dagen](##Historie-Dagen)
 * [Historie Maanden](##Historie-Maanden)
 
 ## History Uren
 ```
-   /api/v1/hist/hours/{desc|asc}
+   /api/v1/hist/hours
 ```
 Geeft een json string terug in de volgende vorm:
 ```
@@ -284,7 +295,7 @@ Geeft een json string terug in de volgende vorm:
 
 ## History Dagen
 ```
-   /api/v1/hist/days/{desc|asc}
+   /api/v1/hist/days
 ```
 Geeft een json string terug in de volgende vorm:
 ```
@@ -307,7 +318,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 ## History Maanden
 ```
-   /api/v1/hist/months/{desc|asc}
+   /api/v1/hist/months
 ```
 Geeft een json string terug in de volgende vorm:
 ```
