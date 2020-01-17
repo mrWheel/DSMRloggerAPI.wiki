@@ -8,7 +8,7 @@ Om erachter te komen welke settings velden er zijn kan de volgende API gebruikt 
 ```
    /api/v1/dev/settings
 ```
-Zie ook [[hier|BeschrijvingGetAPIs#Device-Settings]] 
+Zie ook [[hier|Beschrijving-Get-API's#Device-Settings]] 
 
 Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 ## ed_tariff1 (Geleverde Energy, tarief 1)
