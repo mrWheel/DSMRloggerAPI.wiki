@@ -10,6 +10,7 @@
 
 
 # Device Information
+API call:
 ```
    /api/v1/dev/info
 ```
@@ -46,6 +47,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 
 # Device Time
+API call:
 ```
    /api/v1/dev/time
 ```
@@ -58,6 +60,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 
 # Device Settings
+API call:
 ```
    /api/v1/dev/settings
 ```
@@ -84,6 +87,7 @@ Geeft een json string terug in de volgende vorm:
 
 
 # Smart Meter Information
+API call:
 ```
    /api/v1/sm/info
 ```
@@ -100,6 +104,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 
 # Smart Meter Actual
+API call:
 ```
    /api/v1/sm/actual
 ```
@@ -129,6 +134,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 
 # Smart Meter Velden
+API call:
 ```
    /api/v1/sm/fields
 ```
@@ -208,6 +214,7 @@ Bijvoorbeeld onderstaande API call:
 ```
 
 # Smart Meter Telegram
+API call:
 ```
    /api/v1/sm/telegram
 ```
@@ -269,6 +276,7 @@ Default sortering is **ascending** (nieuwste gegevens éérst, oudste laatst).
 * [Historie Maanden](##Historie-Maanden)
 
 ## History Uren
+API call:
 ```
    /api/v1/hist/hours
 ```
@@ -294,6 +302,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 
 ## History Dagen
+API call:
 ```
    /api/v1/hist/days
 ```
@@ -317,6 +326,7 @@ Geeft een json string terug in de volgende vorm:
 ]}
 ```
 ## History Maanden
+API call:
 ```
    /api/v1/hist/months
 ```
