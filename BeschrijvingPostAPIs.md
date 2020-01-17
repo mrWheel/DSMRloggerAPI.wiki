@@ -66,8 +66,8 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 
 ## mqtt_broker (URL of IP-adres)
 * type: String
-* maxlen: 101
-* Opmerking: Characters
+* maxlen: 100
+* Opmerking: Characters 
 
 ## mqtt_broker_port
 * type: Integer
@@ -76,17 +76,17 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 
 ## mqtt_user
 * type: String
-* maxlen: 40
+* maxlen: 39
 * Opmerking: Characters
 
 ## mqtt_passwd
 * type: String
-* maxlen: 30
+* maxlen: 29
 * Opmerking: Characters
 
 ## mqtt_topTopic
 * type: String
-* maxlen: 21
+* maxlen: 20
 * Opmerking: Characters
 
 ## mqtt_interval (interval voor het versturen van MQTT berichten)
@@ -97,7 +97,7 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 
 ## mindergastoken
 * type: String
-* maxlen: 21
+* maxlen: 20
 * Opmerking: Characters
 
 
