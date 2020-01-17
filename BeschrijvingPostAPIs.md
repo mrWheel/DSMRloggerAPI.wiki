@@ -18,31 +18,31 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 * type: float
 * min: 0
 * max: 10
-* decimalen: 6
+* decimalen: 5
 
 ## ed_tariff2 (Geleverde Energy, tarief 2)
 * type: float
 * min: 0
 * max: 10
-* Decimalen: 6
+* Decimalen: 5
 
 ## er_tariff1 (Opgewekte Energy, tarief 1)
 * type: float
 * min: 0 
 * max: 10
-* Decimalen: 6
+* Decimalen: 5
 
 ## er_tariff2 (Opgewekte Energy, tarief 2)
 * type: float
 * min: 0
 * max: 10
-* Decimalen: 6
+* Decimalen: 5
 
 ## gd_tariff (Gas Geleverd)
 * type: float
 * min: 0
 * max: 10
-* Decimalen: 6
+* Decimalen: 5
 
 ## electr_netw_costs (Netwerk kosten Electra)
 * type: float
