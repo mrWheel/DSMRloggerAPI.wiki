@@ -1,5 +1,3 @@
-# Beschrijving GET API's
-
 * [Device Information](#Device-Information)
 * [Device Time](#Device-Time)
 * [Device Settings](#Device-Settings)
