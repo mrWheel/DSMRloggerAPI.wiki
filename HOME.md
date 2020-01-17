@@ -12,3 +12,5 @@ moet binnen halen.
 
 * [[Beschrijving GET API's|Beschrijving-Get-API's]]
 * [[Beschrijving POST API's|Beschrijving-Post-API's]]
+
+* [[Beschrijving MQTT publicaties|Beschrijving-MQTT]]
