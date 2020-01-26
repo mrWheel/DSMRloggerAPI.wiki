@@ -73,6 +73,7 @@ Geeft een json string terug in de volgende vorm:
   {"name": "electr_netw_costs", "value": 24.00, "type": "f", "min": 0, "max": 100},
   {"name": "gas_netw_costs", "value": 12.00, "type": "f", "min": 0, "max": 100},
   {"name": "tlgrm_interval", "value": 10, "type": "i", "min": 1, "max": 60},
+  {"name": "index_page", "value":" DSMRindex.html", "type": "s", "maxlen": 49},
   {"name": "mqtt_broker", "value":" hassio.local", "type": "s", "maxlen": 101},
   {"name": "mqtt_broker_port", "value": 1883, "type": "i", "min": 0, "max": 9999},
   {"name": "mqtt_user", "value":" pi", "type": "s", "maxlen": 40},
