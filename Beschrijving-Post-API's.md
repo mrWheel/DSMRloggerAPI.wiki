@@ -61,6 +61,11 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 * max: 60
 * Opmerking: Seconden
 
+## index_page
+* type: String
+* maxlen: 49
+* Opmerking: Characters 
+
 ## mqtt_broker (URL of IP-adres)
 * type: String
 * maxlen: 100
