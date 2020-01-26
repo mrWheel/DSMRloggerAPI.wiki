@@ -61,10 +61,11 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 * max: 60
 * Opmerking: Seconden
 
-## index_page
+## index_page (alternatieve index.html pagina)
 * type: String
 * maxlen: 49
 * Opmerking: Characters 
+* Default: DSMRindex.html
 
 ## mqtt_broker (URL of IP-adres)
 * type: String
