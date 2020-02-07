@@ -87,7 +87,7 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 * maxlen: 29
 * Opmerking: Characters
 
-## mqtt_topTopic
+## mqtt_toptopic
 * type: String
 * maxlen: 20
 * Opmerking: Characters
