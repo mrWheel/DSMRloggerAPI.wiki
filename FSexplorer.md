@@ -1,4 +1,3 @@
-# FSexplorer
 De firmware geeft de mogelijkheid om bestanden in het SPIFFS filesysteem te bekijken,
 uploaden en te downloaden. De URL om bij de FSexplorer te komen is
 ```
