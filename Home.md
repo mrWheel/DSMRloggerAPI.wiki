@@ -1,1 +1,1 @@
-* [page1](FSexplorer.md)
+* [page1](FSexplorer)
