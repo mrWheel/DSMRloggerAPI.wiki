@@ -1,3 +1,1 @@
-# Home
-
-[All pages](/pages)
+* [page1](FSexplorer.md)
