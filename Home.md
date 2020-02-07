@@ -1,5 +1,4 @@
 
-* [Home](Home)
 * [DSMRloggerAPI firmware](DSMRloggerAPI-firmware)
 * [Beschrijving Get API's](Beschrijving-Get-API's)
 * [Beschrijving MQTT](Beschrijving-MQTT)
