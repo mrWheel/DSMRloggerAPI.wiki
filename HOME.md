@@ -14,3 +14,12 @@ moet binnen halen.
 * [[Beschrijving POST API's|Beschrijving-Post-API's]]
 
 * [[Beschrijving MQTT publicaties|Beschrijving-MQTT]]
+
+## FSexplorer
+De firmware geeft de mogelijkheid om bestanden in het SPIFFS filesysteem te bekijken,
+uploaden en te downloaden. De URL om bij de FSexplorer te komen is
+```
+     http://DSMR-API.local/FSexplorer
+```
+Door op een bestandsnaam (linker kolom) te klikken kun je de inhoud van het bestand bekijken. Door op
+de tekst `download` te klikken kun je het bestand lokaal opslaan. Door op de tekst `delete` te klikken verwijder je het bestand van SPIFFS. Bestanden die deel uit maken van de standaard GUI kun je niet deleten!
