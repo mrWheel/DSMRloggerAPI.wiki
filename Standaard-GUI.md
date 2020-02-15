@@ -6,7 +6,7 @@ Deze ziet er zo uit:
 Bij het opstarten is de [Actueel] tab actief. Dit ziet er zo uit:
 ![DSMR-ActueelTabel](https://user-images.githubusercontent.com/5585427/74028014-a97c0780-49a9-11ea-9cb2-b45c35ce6f65.png)
 
-De meeste tabs hebben de keuze om de presentatie in tabel vorm of als chart te bekijken:
+Sommige tabs hebben de keuze om de presentatie in tabel vorm of als chart te bekijken:
 ![DSMR-ActueelChart](https://user-images.githubusercontent.com/5585427/74028094-d8927900-49a9-11ea-959a-afb95a0e04b6.png)
 
 Sommige tabs (zoals [allFields] en [DeviceInfo]) hebben alleen een presentatie in tabel vorm:
