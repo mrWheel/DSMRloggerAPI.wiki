@@ -1,4 +1,4 @@
-De DSMRloggerAPI firmware heeft een mogelijkheid om bestanden van de DSMRloggerWS (zgn. `PRD-bestanden`) automatisch te converteren naar een door de DSMRloggerAPI gebruikt formaat.
+De DSMRloggerAPI firmware heeft een mogelijkheid om bestanden van de DSMRloggerWS (zgn. `PRD-bestanden`) automatisch te converteren naar het door de DSMRloggerAPI gebruikt formaat.
 
 Nadat je de DSMRloggerAPI hebt geïnstalleerd en deze 'werkt' kun je met de `FSexplorer` de drie bewaarde `PRD-bestanden` naar SPIFFS uploaden.
 
