@@ -20,7 +20,8 @@ Het default TopTopic van de DSMRloggerAPI firmware is `DSMR-API`.
 Hier vul je in om de hoeveel seconden de DSMR-logger MQTT berichten moeten verzenden. Een goede waarde is bijvoorbeeld `60` (seconden).
 
 # De MQTT publicaties
-Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interval" seconden een serie berichten naar de MQTT broker worden verzonden. Deze berichten zien er zo uit:
+Als bovenstaande settings zijn ingevoerd en opgeslagen zal er om de "MQTT Interval" seconden een serie berichten naar de MQTT broker worden verzonden. Er worden alleen berichten verstuurd, indien er nieuwe informatie is ontvangen van de slimme meter. 
+Deze berichten zien er zo uit:
 
 ```
 {"identification": [{"value": "XMX5LGBBLB2410065887"}]}
