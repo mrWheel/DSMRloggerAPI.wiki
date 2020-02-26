@@ -16,6 +16,7 @@ Geeft een json string terug in de volgende vorm:
 ```
 {"devinfo":[
     {"name": "author", "value": "Willem Aandewiel (www.aandewiel.nl)"},
+    {"name": "hostname", "value": "DSMR-108"},
     {"name": "fwversion", "value": "v0.2.9 (31-01-2020)"},
     {"name": "compiled", "value": "Jan 31 2020 12:22:10"},
     {"name": "freeheap", "value": 16224, "unit": "bytes"},
@@ -70,6 +71,7 @@ Geeft een json string terug in de volgende vorm:
 Geeft een json string terug in de volgende vorm:
 ```
 {"settings":[
+  {"name": "hostname", "value":"DSMR-API", "type": "s", "maxlen": 29},
   {"name": "ed_tariff1", "value": 0.15123, "type": "f", "min": 0, "max": 10},
   {"name": "ed_tariff2", "value": 0.17092, "type": "f", "min": 0, "max": 10},
   {"name": "er_tariff1", "value": 0.13087, "type": "f", "min": 0, "max": 10},
