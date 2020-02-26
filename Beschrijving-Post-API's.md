@@ -76,7 +76,7 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 * maxlen: 49
 * Opmerking: 
   * Characters 
-  * Default: DSMRindex.html
+  * Default: `DSMRindex.html`
 
 ## mqtt_broker (URL of IP-adres)
 * type: String
@@ -120,6 +120,6 @@ Hieronder volgt een opsomming van de `settings velden` met hun formaat.
 * maxlen: 20
 * Opmerking: 
   * Characters
-  * indien korten dan 5 char's worden er geen gegevens naar mindergas.nl verstuurd
+  * indien korter dan 5 char's worden er geen gegevens naar `mindergas.nl` verstuurd
 
 
