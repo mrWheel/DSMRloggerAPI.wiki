@@ -6,3 +6,5 @@
 * [FSexplorer](FSexplorer)
 * [Standaard GUI](Standaard-GUI)
 * [Beschrijving MQTT](Beschrijving-MQTT)
+
+Meer documentatie op [GitBook](https://mrwheel-docs.gitbook.io/dsmrloggerapi/)
